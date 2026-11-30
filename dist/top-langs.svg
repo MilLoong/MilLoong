@@ -124,7 +124,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="355.12"
+          width="355.1"
           height="8"
           fill="#e34c26"
         />
@@ -132,9 +132,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="355.12"
+          x="355.1"
           y="0"
-          width="255.14"
+          width="255.12"
           height="8"
           fill="#f34b7d"
         />
@@ -142,7 +142,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="610.26"
+          x="610.22"
           y="0"
           width="84.49"
           height="8"
@@ -152,7 +152,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="694.75"
+          x="694.71"
           y="0"
           width="46.48"
           height="8"
@@ -162,9 +162,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="741.23"
+          x="741.19"
           y="0"
-          width="33.25"
+          width="33.24"
           height="8"
           fill="#A97BFF"
         />
@@ -172,7 +172,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="774.48"
+          x="774.4300000000001"
           y="0"
           width="19.28"
           height="8"
@@ -182,9 +182,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="793.76"
+          x="793.71"
           y="0"
-          width="18.61"
+          width="18.6"
           height="8"
           fill="#f1e05a"
         />
@@ -192,9 +192,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="812.37"
+          x="812.3100000000001"
           y="0"
-          width="17.64"
+          width="17.68"
           height="8"
           fill="#00ADD8"
         />
@@ -205,7 +205,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 42.79%
+        HTML 42.78%
       </text>
     </g>
   </g>
